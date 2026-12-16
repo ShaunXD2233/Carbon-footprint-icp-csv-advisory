@@ -19,7 +19,7 @@ This carbon consulting study (CIVL4450) develops an actionable decarbonization r
 * **CSV+ Lease Upgrade:** Transitions from voluntary green leases to compulsory performance-based KPIs (**2–3%/yr** reduction for SMEs; **4–6%/yr** for large corporates) backed by a smart-meter tenant portal and dual incentives (tenant rent abatement + employee K-Dollar credits).
 
 ## 4. Key Quantitative Results
-![Scope 3 Breakdown and SBTi Roadmap](diagrams/fig1_carbon_icp_csv.png)
+
 
 | Value Chain / Metric | Baseline / Parameter | Target / Impact |
 | :--- | :--- | :--- |
